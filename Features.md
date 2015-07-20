@@ -1,5 +1,7 @@
 ### Discovering duplicate Feature titles.
 
+There should be no reason to have the exact same Feature titles spanning across various feature files. It is best to keep the feature files cohesive and collect the relevant scenarios in a single feature file.
+
 ### Discovering duplicate Scenario descriptions.
 
 ### Discovering duplicate Steps.
