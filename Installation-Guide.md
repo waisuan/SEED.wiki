@@ -17,10 +17,14 @@ Please refer to the <a href="https://eclipse.org/Xtext/download.html">installati
 
 ### SEED
 
-In Eclipse open the plugin installation dialog **Help > Install New Software...** and add SEED's update site (http://waisuan.github.io/SEED) to the first text field/box that you see. Tick the plugin as soon as it shows up in the box below the text field and follow the instructions that follow.
+In Eclipse, open the plugin installation dialog **Help > Install New Software...** and add SEED's update site (http://waisuan.github.io/SEED) to the first text field/box that you see. Tick the plugin as soon as it shows up in the box below the text field and follow the instructions that follow.
 
 <a href="http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Ftasks%2Ftasks-124.htm">More info...</a>
 
 ***
 
-Install through archive...
+### Install through archive
+
+You can also install the plugin through SEED's archive file (that can be retrieved from its update site).
+
+In Eclipse, open the plugin installation dialog **Help > Install New Software...** and click on the **Add...** button on the dialog. Next, click on the **Archive...** button and you should be able to select the downloaded archive file. Tick the plugin as soon as it shows up in the box below the text field and follow the instructions that follow.
