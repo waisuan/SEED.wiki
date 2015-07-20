@@ -20,6 +20,12 @@ Although Cucumber does not distinguish between 'Given', 'When', 'Then', 'And', a
 
 ### Format Cucumber tests as soon as they are saved (or through CTRL-SHIFT-F).
 
+To remove the tediousness of calling Eclipse's format operation manually, SEED automatically formats the Cucumber tests as soon as the user saves the file.
+
 ### Cucumber grammar/syntax validation -- Before writing neat tests, they have to be valid beforehand!
 
+Since SEED is founded upon Xtext, Xtext first requires Cucumber in grammar form before any of its features can be implemented. Therefore, Xtext would validate the Cucumber tests against the grammar when they are being written and the user would know ASAP when/if he/she has made a syntax error.
+
 ### Outline view of Cucumber tests.
+
+Cucumber tests can get pretty large after some time. To ease the user's navigation/walkthrough of the tests, he/she can view the tests by their outline in Eclipse.
