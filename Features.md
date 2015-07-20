@@ -4,6 +4,8 @@ There should be no reason to have the exact same Feature titles spanning across 
 
 ### Discovering duplicate Scenario descriptions.
 
+Scenario descriptions should also be unique. Using a scenario outline to group together repetitive steps is advisable. Otherwise, scenarios should remain cohesive.
+ 
 ### Discovering duplicate Steps.
 
 ### Provide QuickFix for 'Given' steps that have been repeated across all of the scenarios and migrate them into the 'Background'.
