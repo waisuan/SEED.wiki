@@ -8,4 +8,4 @@ Please refer to the <a href="https://eclipse.org/Xtext/download.html">installati
 
 ### SEED
 
-In Eclipse open the plugin installation dialog **Help > Install New Software...** and add SEED's update site (http://waisuan.github.io/SEED) to the first text field/box that you see.
+In Eclipse open the plugin installation dialog **Help > Install New Software...** and add SEED's update site (http://waisuan.github.io/SEED) to the first text field/box that you see. Tick the plugin as soon as it shows up in the box below the text field and follow the instructions that follow.
