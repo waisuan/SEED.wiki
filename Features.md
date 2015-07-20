@@ -8,9 +8,15 @@ Scenario descriptions should also be unique. Using a scenario outline to group t
  
 ### Discovering duplicate Steps.
 
+It is not necessary to have the exact same steps within a particular scenario. If they exists, the user should think about altering their statements such that a single statement would suffice and cover its intentions.
+
 ### Provide QuickFix for 'Given' steps that have been repeated across all of the scenarios and migrate them into the 'Background'.
 
+In Cucumber, 'Given' steps are used to set up the context of a particular scenario. If it is being repeated across all of the scenarios in the feature file, it is best (and also to improve readability & maintainability) to move these steps into the 'Background'.
+
 ### Provide QuickFix for consecutive Given/When/Then steps and refactor them into 'And' or 'But' steps.
+
+Although Cucumber does not distinguish between 'Given', 'When', 'Then', 'And', and 'But' steps, it is still advisable for the reader's sake to create a scenario that reads like the English/plain-text language. Utilizing the 'And' and 'But' keywords not only help make it easier to understand the scenario but it also encourages the user to think about the necessity of these steps.
 
 ### Format Cucumber tests as soon as they are saved (or through CTRL-SHIFT-F).
 
