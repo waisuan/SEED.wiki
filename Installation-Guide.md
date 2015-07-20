@@ -7,3 +7,5 @@ SEED runs on the Xtext framework. In order for SEED to function properly, Xtext 
 Please refer to the <a href="https://eclipse.org/Xtext/download.html">installation guide</a> that Xtext has provided on their website. The instructions are very similar to how one would typically install a plugin on the Eclipse IDE.
 
 ### SEED
+
+In Eclipse open the plugin installation dialog **Help > Install New Software...** and add SEED's update site (http://waisuan.github.io/SEED) to the first text field/box that you see.
