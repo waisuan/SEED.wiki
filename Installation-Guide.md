@@ -1,0 +1,9 @@
+### <a href="https://eclipse.org/Xtext/index.html">Xtext</a>
+
+> Xtext is a framework for development of programming languages and domain specific languages. It covers all aspects of a complete language infrastructure, from parsers, over linker, compiler or interpreter to fully-blown top-notch Eclipse IDE integration. It comes with great defaults for all these aspects which at the same time can be easily tailored to your individual needs.
+
+SEED runs on the Xtext framework. In order for SEED to function properly, Xtext has to be installed on Eclipse beforehand.
+
+Please refer to the <a href="https://eclipse.org/Xtext/download.html">installation guide</a> that Xtext has provided on their website. The instructions are very similar to how one would typically install a plugin on the Eclipse IDE.
+
+### SEED
