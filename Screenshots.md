@@ -10,7 +10,7 @@
 
 ***
 
-
+**Repeated 'Given' steps in every scenario is flagged for QuickFixing.**
 ![](http://i.imgur.com/lGKr0sT.png)
 
 
