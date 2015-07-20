@@ -2,7 +2,7 @@ SEED is an Eclipse IDE plugin that aims to ease users in writing Cucumber tests.
 ***
 <a href="https://github.com/waisuan/SEED/wiki/Installation-Guide">Installation Guide</a>
 
-<a href="#">Features</a>
+<a href="https://github.com/waisuan/SEED/wiki/Features">Features</a>
 
 <a href="https://github.com/waisuan/SEED/wiki/Screenshots">Screenshots</a>
 
