@@ -1,3 +1,4 @@
+Cucumber feature titles have to be unique.
 ![](http://i.imgur.com/vIa2poa.png)
 
 
