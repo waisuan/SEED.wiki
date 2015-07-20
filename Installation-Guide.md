@@ -2,8 +2,8 @@
 
 * Eclipse 3.6 or above
 * Xtext 2.3.1 or above
-***
 
+***
 
 ### <a href="https://eclipse.org/Xtext/index.html">Xtext</a>
 
