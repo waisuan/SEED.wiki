@@ -1,10 +1,10 @@
-Cucumber feature titles have to be unique.
+**Cucumber feature titles have to be unique.**
 ![](http://i.imgur.com/vIa2poa.png)
 
 
 ***
 
-
+**Consecutive steps are flagged for QuickFixing**
 ![](http://i.imgur.com/XIosbUb.png)
 
 
