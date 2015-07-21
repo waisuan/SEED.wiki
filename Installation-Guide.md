@@ -25,6 +25,6 @@ In Eclipse, open the plugin installation dialog **Help > Install New Software...
 
 ### Install through archive
 
-You can also install the plugin through SEED's archive file (that can be retrieved from its update site).
+You can also install the plugin through SEED's archive file (that can be retrieved from its update site/<a href="https://github.com/waisuan/SEED/releases">releases</a>).
 
 In Eclipse, open the plugin installation dialog **Help > Install New Software...** and click on the **Add...** button on the dialog. Next, click on the **Archive...** button and you should be able to select the downloaded archive file. Tick the plugin as soon as it shows up in the box below the text field and follow the instructions that follow.
