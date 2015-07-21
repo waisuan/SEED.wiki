@@ -17,7 +17,7 @@ Please refer to the <a href="https://eclipse.org/Xtext/download.html">installati
 
 ### SEED
 
-In Eclipse, open the plugin installation dialog **Help > Install New Software...** and add SEED's update site (http://waisuan.github.io/SEED/p2_update_site) to the first text field/box that you see. Tick the plugin as soon as it shows up in the box below the text field and follow the instructions that follow.
+In Eclipse, open the plugin installation dialog **Help > Install New Software...** and add SEED's <a href="http://waisuan.github.io/SEED/p2_update_site">update site</a> to the first text field/box that you see. Press Enter. Tick the plugin as soon as it shows up in the box below the text field and follow the instructions that follow.
 
 <a href="http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Ftasks%2Ftasks-124.htm">More info...</a>
 
