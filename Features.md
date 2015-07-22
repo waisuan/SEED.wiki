@@ -29,3 +29,11 @@ Since SEED is founded upon Xtext, Xtext first requires Cucumber in grammar form 
 ### Outline view of Cucumber tests.
 
 Cucumber tests can get pretty large after some time. To ease the user's navigation/walkthrough of the tests, he/she can view the tests by their outline in Eclipse.
+
+### Identifying lengthy Scenarios and Scenario Outlines.
+
+It is mentioned on the <a href ="https://cucumber.io/docs/reference#scenario">Cucumber docs</a> that each scenario should keep to 3-5 steps in order to not lose their expressiveness.
+
+### Identifying lengthy Background.
+
+It is mentioned on the <a href="https://github.com/cucumber/cucumber/wiki/Background">Cucumber WIKI </a> that the Background should be kept short such that irrelevant steps are moved towards the Step Definitions instead.
