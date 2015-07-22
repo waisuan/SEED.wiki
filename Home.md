@@ -9,3 +9,5 @@ SEED is an Eclipse IDE plugin that aims to ease users in writing clean and consi
 <a href="https://github.com/waisuan/SEED/wiki/What-is-Cucumber%3F">What is Cucumber?</a>
 
 <a href="https://github.com/waisuan/SEED/releases">Releases</a>
+
+<a href = "https://github.com/waisuan/SEED/wiki/Cucumber's-Best-Practices">Cucumber's Best Practices</a>
