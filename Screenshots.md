@@ -7,7 +7,7 @@
 
 **Consecutive steps are flagged for QuickFixing**
 
-![](http://i.imgur.com/XIosbUb.png)
+![](http://i.imgur.com/jefwRSr.png)
 
 
 ***
@@ -29,3 +29,24 @@
 **Repeated steps in/across scenarios are flagged.**
 
 ![](http://i.imgur.com/LIrsKA3.png)
+
+
+***
+
+**It is recommended to keep Background to a maximum of 4 steps.**
+
+![](http://i.imgur.com/E1mCW9Q.png)
+
+
+***
+
+**It is recommended to keep Scenarios/Outlines between 3-5 steps.**
+
+![](http://i.imgur.com/slflsG5.png)
+
+
+***
+
+**It is recommended to have only ONE 'When' step per scenario.**
+
+![](http://i.imgur.com/nIumsKW.png)
