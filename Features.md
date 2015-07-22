@@ -34,6 +34,8 @@ Cucumber tests can get pretty large after some time. To ease the user's navigati
 
 It is mentioned on the <a href ="https://cucumber.io/docs/reference#scenario">Cucumber docs</a> that each scenario should keep to 3-5 steps in order to not lose their expressiveness.
 
+This feature includes identifying scenarios that have more than 1 'When' step. Further explanation on why this is recommended can be found on <a href="https://cucumber.io/docs/reference#steps">here</a>.
+
 ### Identifying lengthy Background.
 
 It is mentioned on the <a href="https://github.com/cucumber/cucumber/wiki/Background">Cucumber WIKI </a> that the Background should be kept short such that irrelevant steps are moved towards the Step Definitions instead.
