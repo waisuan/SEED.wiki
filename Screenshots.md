@@ -50,3 +50,18 @@
 **It is recommended to have only ONE 'When' step per scenario.**
 
 ![](http://i.imgur.com/nIumsKW.png)
+
+
+***
+
+**Repetitive/Similar scenarios can be combined into a single Scenario Outline.**
+
+![](http://i.imgur.com/p7Y6LaQ.png)
+
+
+***
+
+**Each step should only do one thing.**
+
+![](http://i.imgur.com/SBbiU3G.png)
+
