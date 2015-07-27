@@ -38,4 +38,16 @@ This feature includes identifying scenarios that have more than 1 'When' step. F
 
 ### Identifying lengthy Background.
 
-It is mentioned on the <a href="https://github.com/cucumber/cucumber/wiki/Background">Cucumber WIKI </a> that the Background should be kept short such that irrelevant steps are moved towards the Step Definitions instead.
+It is mentioned on the <a href="https://github.com/cucumber/cucumber/wiki/Background">Cucumber WIKI </a> that the Background should be kept short (i.e. not more than 4 steps) such that irrelevant steps are moved towards the Step Definitions instead.
+
+### Identifying conjunctive steps and provide QuickFix for splitting said steps (into multiple steps).
+
+One of Cucumber's best practices include having each step being responsible for a single thing and not doing anymore than that. If there needs to be an 'and' in the step, it should be split into its own step. This keeps each step short and neat.
+
+### Able to detect if a Scenario(s) has multiple/consecutive 'When' steps and suggest a better solution for it.
+
+According to Cucumber's <a href="https://cucumber.io/docs/reference#steps">reference documentation</a>, it's strongly recommended to only have a single 'When' step per scenario. If you feel compelled to add more, it's usually a sign that you should split the scenario up in multiple scenarios.
+
+### Able to detect if/when multiple Scenarios are similar to one another and provide QuickFix for combining them into a single Scenario Outline.
+
+Copying and pasting scenarios to use different values quickly can become tedious and repetitive. Therefore, Cucumber has provided the Scenario Outline template to counter this annoyance. However, it can get increasingly difficult to keep track of which Scenarios that you have written so far are similar to the ones that you're about to add onto the Cucumber test file. Therefore, SEED will aid the user in such a way that when it detects potential Scenario Outline candidates, it will tell the user AND also provide a QuickFix option for combining them without the user having to manually do it!
