@@ -18,10 +18,6 @@ In Cucumber, 'Given' steps are used to set up the context of a particular scenar
 
 Although Cucumber does not distinguish between 'Given', 'When', 'Then', 'And', and 'But' steps, it is still advisable for the reader's sake to create a scenario that reads like the English/plain-text language. Utilizing the 'And' and 'But' keywords not only help make it easier to understand the scenario but it also encourages the user to think about the necessity of these steps.
 
-### Format Cucumber tests as soon as they are saved (or through CTRL-SHIFT-F).
-
-To remove the tediousness of calling Eclipse's format operation manually, SEED automatically formats the Cucumber tests as soon as the user saves the file.
-
 ### Cucumber grammar/syntax validation -- Before writing neat tests, they have to be valid beforehand!
 
 Since SEED is founded upon Xtext, Xtext first requires Cucumber in grammar form before any of its features can be implemented. Therefore, Xtext would validate the Cucumber tests against the grammar when they are being written and the user would know ASAP when/if he/she has made a syntax error.
