@@ -51,3 +51,5 @@ According to Cucumber's <a href="https://cucumber.io/docs/reference#steps">refer
 ### Able to detect if/when multiple Scenarios are similar to one another and provide QuickFix for combining them into a single Scenario Outline.
 
 Copying and pasting scenarios to use different values quickly can become tedious and repetitive. Therefore, Cucumber has provided the Scenario Outline template to counter this annoyance. However, it can get increasingly difficult to keep track of which Scenarios that you have written so far are similar to the ones that you're about to add onto the Cucumber test file. Therefore, SEED will aid the user in such a way that when it detects potential Scenario Outline candidates, it will tell the user AND also provide a QuickFix option for combining them without the user having to manually do it!
+
+More on Scenario Outlines and how two or more Scenarios can be similar can be found on <a href="https://github.com/cucumber/cucumber/wiki/Scenario-Outlines">here</a> and <a href="https://cucumber.io/docs/reference#scenario-outline">here</a>.
