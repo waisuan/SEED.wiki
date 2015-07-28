@@ -28,7 +28,7 @@ Cucumber tests can get pretty large after some time. To ease the user's navigati
 
 ### Preferences.
 
-With the help of Xtext, SEED allows users to customize their Cucumber tests in terms of syntax coloring and test templates. This can be done through the Eclipse "Preferences" option (under "Gherkin")
+With the help of Xtext, SEED allows users to customize their Cucumber tests in terms of syntax coloring and test templates. This can be done through the Eclipse "Preferences" option (under "Gherkin").
 
 ### Identifying lengthy Scenarios and Scenario Outlines.
 
